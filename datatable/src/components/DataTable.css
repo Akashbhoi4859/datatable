@@ -1,0 +1,115 @@
+/* === Container === */
+.datatable-container {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background: #ffffff;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    font-family: "Inter", sans-serif;
+  }
+  
+  /* === Controls (Search + Filter) === */
+  .datatable-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  
+  .search-box {
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+    min-width: 220px;
+    transition: all 0.2s ease;
+  }
+  .search-box:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+  }
+  
+  /* === Filter Dropdown === */
+  .filter-dropdown {
+    position: relative;
+  }
+  .filter-button {
+    padding: 0.5rem 1rem;
+    border: 1px solid #d1d5db;
+    background: #f9fafb;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s ease;
+  }
+  .filter-button:hover {
+    background: #f3f4f6;
+  }
+  .dropdown-menu {
+    position: absolute;
+    top: 110%;
+    right: 0;
+    background: #fff;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    padding: 0.5rem;
+    min-width: 160px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+    z-index: 50;
+  }
+  .dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 14px;
+    padding: 0.25rem 0;
+    cursor: pointer;
+  }
+  .dropdown-item:hover {
+    background: #f9fafb;
+  }
+  
+  /* === Table === */
+  .datatable {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    overflow: hidden;
+    font-size: 14px;
+  }
+  
+  .datatable th,
+  .datatable td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: left;
+  }
+  
+  .datatable th {
+    background: #f9fafb;
+    font-weight: 600;
+    cursor: pointer;
+    user-select: none;
+  }
+  
+  .datatable tr:nth-child(even) {
+    background: #fafafa;
+  }
+  
+  .datatable tr:hover {
+    background: #f3f4f6;
+  }
+  
+  .no-data {
+    text-align: center;
+    padding: 1rem;
+    color: #6b7280;
+    font-style: italic;
+  }
+  
